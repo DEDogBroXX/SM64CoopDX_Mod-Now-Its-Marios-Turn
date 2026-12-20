@@ -1,7 +1,9 @@
 # SM64CoopDX_Mod-Now-Its-Marios-Turn
 
-Author / 作者： Kaze, Tomatobird8English (romhacking.com):Born from the deepest, darkest recesses of Kaze's soul, Super Releasio 64 has you play as Toad, in levels made of Toad, while listening to Toad. Many of Toad's moves will result in him gaining extreme speed near-instantly. A version with the number textures reverted back from Toad is also available, edited by Tomatobird8.
+Author / 作者： usernamesarespiders, LinCrash
 
-中文：诞生于 Kaze 灵魂最深处、最黑暗的角落——《Super Releasio 64》让你扮演 Toad，在由 Toad 构成的关卡里冒险，耳边听到的也都是 Toad。Toad 的许多动作会让他在瞬间获得极高速度。另有一个由 Tomatobird8 编辑、把数字贴图从 Toad 改回原版的版本可供选择。
+English (sm64games.com):Mario is forced to try out a collection of revisited levels turned kaizo-lite from Luigi's and Yoshi's early years. Not quite the expected collab, eh? This old hack was shelved alongside prototypes, but was slowly revived with help by level edit maestro LinCrash. Now features 135 stars + a DLC of 100 green stars to find.
+
+中文：马里奥被迫去挑战一批根据 Luigi 和 Yoshi 早年作品重新制作、转为轻度 kaizo 的关卡。这合作方式有点出乎意料吧？这个老改版曾和原型一起被搁置，后来在关卡编辑大师 LinCrash 的帮助下慢慢复活。现在包含 135 颗星，外加 100 颗绿星 DLC 可收集。
 
 Ported by DogBro.
