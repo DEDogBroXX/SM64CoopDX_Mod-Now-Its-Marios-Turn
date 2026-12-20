@@ -1,0 +1,17 @@
+vec3f_set(gLevelValues.starPositions.KoopaBobStarPos, 3030, 4500, -4600)
+vec3f_set(gLevelValues.starPositions.KoopaThiStarPos, 7100, -1300, -6000)
+vec3f_set(gLevelValues.starPositions.KingBobombStarPos, 2907.0, 6739.0, -1388.0)
+vec3f_set(gLevelValues.starPositions.KingWhompStarPos, -8059.0, 9246.0, -9706.0)
+vec3f_set(gLevelValues.starPositions.EyerockStarPos, 0.0, 710.0, 0.0)
+vec3f_set(gLevelValues.starPositions.BigBullyStarPos, 100.0, 4200.0, -9200.0)
+vec3f_set(gLevelValues.starPositions.ChillBullyStarPos, 22.0, -887.0, -18299.0)
+vec3f_set(gLevelValues.starPositions.BigPiranhasStarPos, -5874.0, 2164.0, -4065.0)
+vec3f_set(gLevelValues.starPositions.WigglerStarPos, 10424.0, 5835.0, 22506.0)
+vec3f_set(gLevelValues.starPositions.PssSlideStarPos, 3971.0, 1970.0, 2233.0)
+vec3f_set(gLevelValues.starPositions.GhostHuntBooStarPos, 3971.0, 1970.0, 2233.0)
+gLevelValues.floorLowerLimit = -15197
+gLevelValues.cellHeightLimit = 24746
+gBehaviorValues.trajectories.BowlingBallThiLargeTrajectory = get_trajectory("sThiHugeMetalBallTraj")
+gBehaviorValues.trajectories.BowlingBallThiSmallTrajectory = get_trajectory("sThiTinyMetalBallTraj")
+gBehaviorValues.trajectories.BowlingBallBobTrajectory = get_trajectory("bob_seg7_metal_ball_path0")
+gBehaviorValues.trajectories.BowlingBallTtmTrajectory = get_trajectory("ttm_seg7_trajectory_070170A0")
